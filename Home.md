@@ -42,7 +42,8 @@ At the time of execution, the following arguments can be passed to the regular a
 * The stereoscopic mode
 * The path for the current profile
 
-For the log matching functions, the line of the log that matches can be optionally be passed.
+For the log matching functions, the line of the log that matches can be optionally be passed. Note that the regex match ignores case. Both functions search the log line by line so multiline match conditions cannot be used.
+
 For the window matching functions, the window id can be passed.
 
 Scripts can be tested from the settings page. Users can configure the polling interval. There is feedback regarding errors and messages returned from command execution.
@@ -54,6 +55,8 @@ The log monitor and window monitors are only started if there are tasks to be pe
 
 For the log events, both a match and nomatch string can be provided. If both are present, the task fires only if:
 _match AND NOT nomatch_.
+
+If you are using the log regex match, I suggest taking a complete log and pasting it into the page at [http://pythex.org/](http://pythex.org/) and then create your regex to see that it matches what you intend. Again, the search is done on individual lines, so multiline matches are not possible.
 
 For the window events, the proper window id's can be found here: [http://kodi.wiki/view/Window_IDs](http://kodi.wiki/view/Window_IDs)
 
